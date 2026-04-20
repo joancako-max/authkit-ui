@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AuthKit - Login/Signup UI</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <section class="panel">
+        <h1>AuthKit UI</h1>
+        <p>Clean login and signup flow with validation and focus states.</p>
+        <div class="bullets">
+          <span>Input validation and error messages</span>
+          <span>Keyboard-friendly layout</span>
+          <span>Reusable form structure</span>
+        </div>
+      </section>
+
+      <section class="auth-card">
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-mode="login" type="button">Login</button>
+          <button class="tab" data-mode="signup" type="button">Sign up</button>
+        </div>
+
+        <form id="authForm" novalidate>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="name@email.com" required />
+            <div class="error" id="emailError"></div>
+          </div>
+          <div class="field" id="nameField" hidden>
+            <label for="name">Full name</label>
+            <input id="name" type="text" placeholder="Joan Cako" />
+            <div class="error" id="nameError"></div>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" type="password" placeholder="••••••••" required />
+            <div class="error" id="passError"></div>
+          </div>
+          <button class="submit" type="submit">Continue</button>
+          <div class="helper" id="helperText">No backend, UI demo only.</div>
+        </form>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
